@@ -101,7 +101,7 @@ Visit me on GitHub!
 
 {{< /tab >}}
 
-{{< special-tab label="Extracurriculars" >}}
+{{< special-tab label="Volunteer Work" >}}
 
 {{< timeline >}}
 
